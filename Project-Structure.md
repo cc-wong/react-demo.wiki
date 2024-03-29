@@ -1,0 +1,31 @@
+# The Webapp
+
+Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
+
+## The React app
+| File/Directory | Description |
+| :--- | :--- |
+| src/App.js | The main React component. |
+| src/App.css | CSS style sheet for `App.js`. |
+| src/components/ | Location of the supporting React components.<br>CSS style sheets of these components are also included here. |
+| src/types/ | Location of type definitions (data types, exceptions, etc.). |
+| src/utils/ | Location of utility modules. |
+| src/\_\_tests\_\_/ | React component test suites. |
+
+## Webapp entry point and template
+| File/Directory | Description |
+| :--- | :--- |
+| public/index.html<br>src/index.js<br>src/index.css | Page template and Javascript entry point. |
+| public/ | Includes the aforementioned `public.html` and images, etc. to be included in it. |
+
+## Miscellaneous files for the webapp
+| File/Directory | Description |
+| :--- | :--- |
+| package.json<br>package-lock.json | Dependency library configurations. |
+| setupTests.js | Included upon project creation.<br>See [here](https://create-react-app.dev/docs/running-tests/#srcsetuptestsjs) for details. |
+
+# Others
+| File/Directory | Description |
+| :--- | :--- |
+| README.md | The contents of this repository's README section. |
+| reference_materials | Miscellaneous files and document for reference. |
