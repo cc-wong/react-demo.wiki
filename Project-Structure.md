@@ -3,7 +3,7 @@
 Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
 
 ## The React app
-![React component diagram](/assets/react-component-structure.png)
+![React component structure](https://github.com/cc-wong/react-demo/assets/52849782/3fb93c5d-1d10-4d21-90ac-23434933c9a1)
 | File/Directory | Description |
 | :--- | :--- |
 | src/App.js | The main React component. |
