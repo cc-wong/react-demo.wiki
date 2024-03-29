@@ -29,4 +29,4 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | File/Directory | Description |
 | :--- | :--- |
 | README.md | The contents of this repository's README section. |
-| reference_materials | Miscellaneous files and document for reference. |
+| assets/ | Miscellaneous files and documents. |
