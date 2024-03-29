@@ -3,6 +3,7 @@
 Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
 
 ## The React app
+
 | File/Directory | Description |
 | :--- | :--- |
 | src/App.js | The main React component. |
