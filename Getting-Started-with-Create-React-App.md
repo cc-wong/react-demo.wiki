@@ -1,4 +1,5 @@
-> **NOTE: This guide was included in the README.md file on project initialization with Create React App.**
+> [!NOTE]
+> This guide was included in the `README.md` file on project initialization.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
