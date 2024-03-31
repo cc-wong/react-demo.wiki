@@ -9,7 +9,7 @@
 | Instance | Base URL | Remark(s) |
 | ---: | :--- | :--- |
 | Local | http://localhost:5000 | See [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start it at your local machine. |
-| Cloud (at Render) | https://python-webservice-demo.onrender.com | |
+| Cloud (at Render) | https://python-webservice-demo.onrender.com | Spins down after some time of inactivity.<br>If an API call is made while it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data. |
 
 **Endpoint:** `/getSumoHonbashoSchedule`
 * API documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
@@ -20,3 +20,8 @@
 | REACT_APP_NAME | Webapp name as shown in the page title. | |
 | REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. | |
 | REACT_APP_API_SOURCE | Determines the source of the API. | LOCAL, RENDER | LOCAL |
+
+See:
+* [[Application configurations in this project's structure|Project-Structure#application-configurations]]
+* [Create React App's documentation on .env files](https://create-react-app.dev/docs/adding-custom-environment-variables/#what-other-env-files-can-be-used)
+
