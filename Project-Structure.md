@@ -19,6 +19,12 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | public/index.html<br>src/index.js<br>src/index.css | Page template and Javascript entry point. |
 | public/ | Includes the aforementioned `public.html` and images, etc. to be included in it. |
 
+## Application configurations
+| File/Directory | Description |
+| :--- | :--- |
+| src/conf/ | Static application configurations that are the same in all environments. |
+| .env<br>.env.development<br>.env.production<br>(etc...) | Environment variable configurations.<br>Includes configurations that differ across environments. |
+
 ## Miscellaneous files for the webapp
 | File/Directory | Description |
 | :--- | :--- |
