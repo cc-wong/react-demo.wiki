@@ -19,3 +19,4 @@
 | :--- | :--- | :--- | :--- |
 | REACT_APP_API_SOURCE | Determines the source of the API. | LOCAL, RENDER | LOCAL |
 
+<https://create-react-app.dev/docs/adding-custom-environment-variables/#what-other-env-files-can-be-used>
