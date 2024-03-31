@@ -15,11 +15,7 @@
 * API documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
 
 ## Environment variables
-| Name | Description |
-| :--- | :--- |
-| REACT_APP_API_SOURCE | Determines the source of the API. |
-
-### REACT_APP_API_SOURCE
-Possible values: LOCAL, RENDER
-
+| Name | Description | Possible values | Default |
+| :--- | :--- | :--- | :--- |
+| REACT_APP_API_SOURCE | Determines the source of the API. | LOCAL, RENDER | LOCAL |
 
