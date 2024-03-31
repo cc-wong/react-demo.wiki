@@ -17,4 +17,6 @@
 ## Environment variables
 | Name | Description | Possible values | Default |
 | :--- | :--- | :--- | :--- |
+| REACT_APP_NAME | Webapp name as shown in the page title. | |
+| REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. | |
 | REACT_APP_API_SOURCE | Determines the source of the API. | LOCAL, RENDER | LOCAL |
