@@ -15,11 +15,11 @@
 * API documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
 
 ## Environment variables
-| Name | Description | Possible values | Default |
-| :--- | :--- | :--- | :--- |
-| REACT_APP_NAME | Webapp name as shown in the page title. | |
-| REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. | |
-| REACT_APP_API_SOURCE | Determines the source of the API. | LOCAL, RENDER | LOCAL |
+| Name | Description |
+| :--- | :--- |
+| REACT_APP_NAME | Webapp name as shown in the page title. |
+| REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. |
+| REACT_APP_API_BASE_URL | Base URL of the API service.<br>See "Webservice API". |
 
 See:
 * [[Application configurations in this project's structure|Project-Structure#application-configurations]]
