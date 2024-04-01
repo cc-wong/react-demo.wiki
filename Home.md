@@ -19,7 +19,7 @@
 | :--- | :--- |
 | REACT_APP_NAME | Webapp name as shown in the page title. |
 | REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. |
-| REACT_APP_API_BASE_URL | Base URL of the API service.<br>See "Webservice API". |
+| REACT_APP_API_BASE_URL | Base URL of the API service.<br>See [the "Webservice API" section](#webservice-api). |
 
 See:
 * [[Application configurations in this project's structure|Project-Structure#application-configurations]]
