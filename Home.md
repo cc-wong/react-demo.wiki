@@ -10,7 +10,8 @@
 | Instance | Base URL | Remark(s) |
 | ---: | :--- | :--- |
 | Local | http://localhost:5000 | See [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start it at your local machine. |
-| Cloud (at Render) | https://python-webservice-demo.onrender.com | Spins down after some time of inactivity.<br>If an API call is made when it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data. |
+| At Render (cloud) | https://python-webservice-demo.onrender.com | Spins down after some time of inactivity.<br>If an API call is made when it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data. |
+| At Azure (cloud) | https://python-ws-demo.azurewebsites.net | Using free tier. |
 
 **Endpoint:** `/getSumoHonbashoSchedule`
 * API documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
