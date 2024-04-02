@@ -6,12 +6,8 @@
 | On Netlify | <https://honbasho-schedule-lookup.netlify.app/> | Latest production deployment:<br>[![Netlify Status](https://api.netlify.com/api/v1/badges/ac03d89a-f781-4392-a11d-16a3bed7440d/deploy-status)](https://app.netlify.com/sites/honbasho-schedule-lookup/deploys) |
 
 ## Webservice API
-
-| Instance | Base URL | Remark(s) |
-| ---: | :--- | :--- |
-| Local | http://localhost:5000 | See [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start it at your local machine. |
-| At Render (cloud) | https://python-webservice-demo.onrender.com | Spins down after some time of inactivity.<br>If an API call is made when it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data. |
-| At Azure (cloud) | https://python-ws-demo.azurewebsites.net | Using free tier. |
+[Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo): see [here](https://github.com/cc-wong/python-webservice-demo/wiki#environments) for the list of instances.
+* A local instance should normally be used for development; this is also the one configured at `.env.development`. See [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start one at your local machine.
 
 **Endpoint:** `/getSumoHonbashoSchedule`
 * API documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
