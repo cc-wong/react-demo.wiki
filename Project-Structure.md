@@ -29,7 +29,7 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | File/Directory | Description |
 | :--- | :--- |
 | package.json<br>package-lock.json | Dependency library configurations. |
-| setupTests.js | Included upon project creation.<br>See [here](https://create-react-app.dev/docs/running-tests/#srcsetuptestsjs) for details. |
+| src/setupTests.js | Included upon project creation.<br>See [here](https://create-react-app.dev/docs/running-tests/#srcsetuptestsjs) for details. |
 
 # Others
 | File/Directory | Description |
