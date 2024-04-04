@@ -2,7 +2,7 @@
 
 | Environment | URL | Uses API instance<br>(see [here](https://github.com/cc-wong/python-webservice-demo/wiki#environments) for instance list) |
 | ---: | :--- | :--- |
-| Local development | <http://localhost:3000> | Local<br>- Normally used and as configured at `.env.development`; see [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start one at your local machine) |
+| Local development | <http://localhost:3000> | Local<br>- Normally used and as configured in `.env.development`; see [the GitHub page of Python Webservice Demo](https://github.com/cc-wong/python-webservice-demo) on how to set up and start one at your local machine) |
 | On Netlify<br>[![Netlify Status](https://api.netlify.com/api/v1/badges/ac03d89a-f781-4392-a11d-16a3bed7440d/deploy-status)](https://app.netlify.com/sites/honbasho-schedule-lookup/deploys) | <https://honbasho-schedule-lookup.netlify.app/> | Cloud (Render)<br>- It may take a significant amount of time to retrieve and load data if the API has not been called for some time, but subsequent calls made shortly afterwards should be quick. For details please read [this Wiki section](https://github.com/cc-wong/python-webservice-demo/wiki#environments). |
 
 **API Endpoint:** `/getSumoHonbashoSchedule`
