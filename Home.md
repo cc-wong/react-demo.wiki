@@ -15,7 +15,6 @@
 | REACT_APP_VERSION | Webapp version number as configured in `package.json`. |
 | REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. |
 | REACT_APP_API_BASE_URL | Base URL of the API service.<br>See [the "Webservice API" section](#webservice-api). |
-| REACT_APP_REMOTE_API | Boolean flag which denotes whether the URL configured at `REACT_APP_API_BASE_URL` corresponds to a remote API. |
 
 See:
 * [[Application configurations in this project's structure|Project-Structure#application-configurations]]
