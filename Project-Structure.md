@@ -35,5 +35,5 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | File/Directory | Description |
 | :--- | :--- |
 | README.md | The contents of this repository's README section. |
-| .github/workflows/NetlifyDeploy.yaml | The workflow configurations for deployment to Netlify.<br>See [here](../wiki/Deployment-Workflow) for details. |
+| .github/workflows/ | The path for workflow configuration files. |
 | assets/ | Miscellaneous files and documents. |
