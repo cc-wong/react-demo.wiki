@@ -8,7 +8,7 @@
 **API Endpoint:** `/getSumoHonbashoSchedule`
 * Documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
 
-## Environment variables
+# Environment variables
 | Name | Description |
 | :--- | :--- |
 | REACT_APP_NAME | Webapp name as shown in the page title. |
