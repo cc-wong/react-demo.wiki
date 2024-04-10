@@ -11,7 +11,7 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | src/components/ | Location of the supporting React components.<br>CSS style sheets of these components are also included here. |
 | src/types/ | Location of type definitions (data types, exceptions, etc.). |
 | src/utils/ | Location of utility modules. |
-| src/\_\_tests\_\_/ | React component test suites. |
+| *.test.js<br>\_\_tests\_\_/ | File name suffix of test suites and folders that contain them. |
 
 ## Webapp entry point and template
 | File/Directory | Description |
