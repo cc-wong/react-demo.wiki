@@ -3,7 +3,8 @@
 Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
 
 ## The React app
-![React component structure](https://github.com/cc-wong/react-demo/assets/52849782/3fb93c5d-1d10-4d21-90ac-23434933c9a1)
+<img width="750" alt="React component diagram" src="https://github.com/cc-wong/react-demo/assets/52849782/0b5aad04-576a-4754-bf85-674457bf6b14">
+
 | File/Directory | Description |
 | :--- | :--- |
 | src/App.js | The main React component. |
@@ -11,7 +12,12 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 | src/components/ | Location of the supporting React components.<br>CSS style sheets of these components are also included here. |
 | src/types/ | Location of type definitions (data types, exceptions, etc.). |
 | src/utils/ | Location of utility modules. |
-| *.test.js<br>\_\_tests\_\_/ | File name suffix of test suites and folders that contain them. |
+
+### Test cases
+| File/Directory | Description |
+| :--- | :--- |
+| src/App.test.js | Integration tests of `App.js`, ie. the whole app. |
+| \_\_tests\_\_/\*.test.js | Unit test suite of the component with the same name.<br>The `__tests__` folder is at the same directory as the corresponding component. |
 
 ## Webapp entry point and template
 | File/Directory | Description |
