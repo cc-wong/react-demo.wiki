@@ -15,7 +15,7 @@
 | Name | Description |
 | --- | :--- |
 | Deploy to Netlify<br>[![Deploy to Netlify](https://github.com/cc-wong/react-demo/actions/workflows/NetlifyDeploy.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/NetlifyDeploy.yaml) | Runs test cases on and deploys updates on `master` to the Netlify instance.<br>See [here](./Deployment-Workflow) for details. |
-| Run Test Cases<br>[![Run Test Cases](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml) | Runs test cases on updates to branches for upcoming version(s).<br>Currently triggered for the `next-version` branch. |
+| Run Test Cases<br>[![Run Test Cases](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml) | Runs test cases on updates to branches for upcoming version(s).<br>Currently triggered for branches `next-version` and `multilanguage`. |
 
 # Enhancement(s) planned for next release
 (TBC)
