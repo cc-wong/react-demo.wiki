@@ -18,4 +18,11 @@
 | Run Test Cases<br>[![Run Test Cases](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml) | Runs test cases on updates to branches for upcoming version(s).<br>Currently triggered for branches `next-version` and `multilanguage`. |
 
 # Enhancement(s) planned for next release
-(TBC)
+1. Top navigation bar.
+2. Multi-language support (i18n): English, Chinese and Japanese.
+3. Enhance error message box.
+   - Revise wordings.
+   - New refresh button for API timeout.
+4. Non-feature changes:
+   - Revise component names.
+   - Code refactor.
