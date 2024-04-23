@@ -25,4 +25,6 @@
    - New refresh button for API timeout.
 4. Non-feature changes:
    - Revise component names.
+   - Rename `REACT_APP_API_BASE_URL` to `REACT_APP_API_BASE_URL_SUMOSCHEDULE`.\
+     To allow the use of multiple APIs in the future.
    - Code refactor.
