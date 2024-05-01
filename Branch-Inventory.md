@@ -8,4 +8,4 @@
 To be merged to `next-version` once ready to be included in the next release.
 | Name | Description |
 | --- | :--- |
-| multilanguage | Multilanguage support. |
+| (nil) | (nil) |
