@@ -11,20 +11,5 @@
   - Documentation: <https://cc-wong.github.io/python-webservice-demo/#/GetData/get_getSumoHonbashoSchedule>
 * _A timeout occurs if the API call does not get a response in **60 (sixty) seconds**._
 
-# GitHub workflows
-| Name | Description |
-| --- | :--- |
-| Deploy to Netlify<br>[![Deploy to Netlify](https://github.com/cc-wong/react-demo/actions/workflows/NetlifyDeploy.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/NetlifyDeploy.yaml) | Runs test cases on and deploys updates on `master` to the Netlify instance.<br>See [here](./Deployment-Workflow) for details. |
-| Run Test Cases<br>[![Run Test Cases](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/RunTests.yaml) | Runs test cases on updates to branches for upcoming version(s).<br>Currently triggered for branches `next-version` and `multilanguage`. |
-
 # Enhancement(s) planned for next release
-1. Top navigation bar.
-2. Multi-language support (i18n): English, Chinese and Japanese.
-3. Enhance error message box.
-   - Revise wordings.
-   - New refresh button for API timeout.
-4. Non-feature changes:
-   - Revise component names.
-   - Rename `REACT_APP_API_BASE_URL` to `REACT_APP_API_BASE_URL_SUMOSCHEDULE`.\
-     To allow the use of multiple APIs in the future.
-   - Code refactor.
+(TBC)
