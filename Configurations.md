@@ -4,7 +4,7 @@ See [[the Application configurations in this project's structure|Project-Structu
 File: `src/conf/config.json`
 | Name | Description |
 | :--- | :--- |
-| api.urlFormat | Format of the API URL.<br>`%API_BASE_URL%` and `%YEAR%` are replaced with the base URL configured in the environment variables and the year selected in the dropdown box before making an API call. |
+| api.urlFormat.{key} | Format os.<br>`%API_BASE_URL%` and `%YEAR%` are replaced with the base URL configured in the environment variables and the year selected in the dropdown box before making an API call. |
 | api.timeout | API timeout in seconds. |
 | yearDropdown.maxYearsFromCurrent | Maximum number of years from the current year to be available for selection in the Year dropdown box. |
 
@@ -16,7 +16,7 @@ Reference: <https://create-react-app.dev/docs/adding-custom-environment-variable
 | REACT_APP_NAME | Webapp name as shown in the page title. |
 | REACT_APP_VERSION | Webapp version number as configured in `package.json`. |
 | REACT_APP_DESCRIPTION | Description of the webapp; content of meta element with name `description`. |
-| REACT_APP_API_BASE_URL | Base URL of the API service.<br>See [the "Webservice API" section](#webservice-api). |
+| REACT_APP_API_BASE_URL_SUMOSCHEDULE | Base URL of the Sumo Schedule API service.<br>See [the "Webservice API" section](#webservice-api). |
 
 # Text configuration
 File: `src/conf/text-config.json`
