@@ -1,5 +1,5 @@
 # GitHub workflow
-**Workflow name:** Run Tests and Deploy\
+**Workflow name:** Run Tests and Deploy [![Run Tests and Deploy](https://github.com/cc-wong/react-demo/actions/workflows/test-and-deploy.yaml/badge.svg)](https://github.com/cc-wong/react-demo/actions/workflows/test-and-deploy.yaml)\
 **Configuration file:** test-and-deploy.yaml\
 **Triggered by:** Push requests to `master`, `next-version` branch or version-related tags (starting with `version-` or in `v[num].[num].[num]` format)
 
