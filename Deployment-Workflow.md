@@ -1,9 +1,14 @@
-# Deploy to Netlify
-Upon a push request to `master`, the workflow builds and deploys the latest source on `master` to Netlify.
-<img width="764" alt="Workflow - Deploy to Netlify" src="https://github.com/cc-wong/react-demo/assets/52849782/b6daa8cc-f7b5-4600-b3fd-7071084f7762">
+# GitHub workflow
+**Workflow name:** Run Tests and Deploy\
+**Configuration file:** test-and-deploy.yaml\
+**Triggered by:** Push requests to `master`, `next-version` branch or version-related tags (starting with `version-` or in `v[num].[num].[num]` format)
 
-**Configuration file:** NetlifyDeploy.yaml
-1. Checkout source to a temporary work folder for GitHub workflows.
-2. Run all test cases.
-3. Create a production build.
-4. Upload the build to Netlify and deploy it to Production.
+<img width="768" alt="Workflow: Run Tests and Deploy" src="https://github.com/cc-wong/react-demo/assets/52849782/64e2776c-a3d3-4dfe-86a7-6f172b68e410">
+
+For `master`:
+1. Run all test cases.
+2. Create a production build.
+3. Upload the build to Netlify and deploy it to Production.
+
+For others:
+1. Run all test cases.
