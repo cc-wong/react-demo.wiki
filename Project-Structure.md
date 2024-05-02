@@ -26,6 +26,7 @@ Base path: `src/components/common/`
 | LoadingText.css | CSS stylesheet for the loading text. |
 
 #### Navigation bar
+<img width="286" alt="Component Diagram - Navigation bar" src="https://github.com/cc-wong/react-demo/assets/52849782/edc821c1-411d-4e37-a3e4-d4d983724d70">
 
 Base path: `src/components/nav/`
 | File/Directory | Description |
@@ -36,6 +37,7 @@ Base path: `src/components/nav/`
 | LanguageSelector.css | CSS stylesheet for the language selector. |
 
 #### Sumo Tournament Schedule Lookup
+<img width="873" alt="Component Diagram - Sumo Tournament Schedule Lookup" src="https://github.com/cc-wong/react-demo/assets/52849782/d79a9f8e-f99d-4a86-a167-8a6bbc928301">
 
 Base path: `src/components/`
 | File/Directory | Description |
@@ -59,6 +61,8 @@ Base path: `src/api/`
 | SumoScheduleService.js | Service module for the Sumo Tournament Schedule API. |
 
 ### Data types
+<img width="689" alt="Component Diagram - Data types" src="https://github.com/cc-wong/react-demo/assets/52849782/17602e54-79a2-4c05-b308-3650eddab794">
+
 Base path: `src/types/`
 | File/Directory | Description |
 | :--- | :--- |
