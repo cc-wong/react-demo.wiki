@@ -1,28 +1,84 @@
 # The Webapp
-
 Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
 
 ## The React app
 <img width="750" alt="React component diagram" src="https://github.com/cc-wong/react-demo/assets/52849782/0b5aad04-576a-4754-bf85-674457bf6b14">
 
+Base path: `src/`
 | File/Directory | Description |
 | :--- | :--- |
-| src/App.js | The main React component. |
-| src/App.css | CSS style sheet for `App.js`. |
-| src/components/ | Location of the supporting React components.<br>The CSS style sheet of a component is to be included in the same directory as the corresponding JS file. |
-| src/api/ | Location of API service module(s) and their base module, `AbstractAPIService`. |
-| src/types/ | Location of type definitions (data types, exceptions, etc.). |
-| src/utils/ | Location of utility modules. |
+| App.js | The main React component. |
+| App.css | CSS style sheet for `App.js`. |
 | i18n.js | The internationalization configuration module.<br>Also includes function definitions used in translation configurations. |
+| components/ | Location of the supporting React components.<br>The CSS style sheet of a component is to be included in the same directory as the corresponding JS file. |
+| api/ | Location of API service module(s) and their base module, `AbstractAPIService`. |
+| types/ | Location of type definitions (data types, exceptions, etc.). |
+| utils/ | Location of utility modules. |
 
-### Test cases
+### Components
+#### Common
+Base path: `src/components/common/`
 | File/Directory | Description |
 | :--- | :--- |
-| src/App.test.js | Integration tests of `App.js`, ie. the whole app.<br>`App.test.json` at the same directory contains test data for its test cases. |
-| \_\_tests\_\_/\*.test.js | Unit test suite of the component with the same name.<br>The `__tests__` folder is at the same directory as the corresponding component. |
+| ErrorMessageBox.js | The error message box. |
+| ErrorMessageBox.css | CSS stylesheet for the error message box. |
+| LoadingText.js | The text displayed when pending data load, eg. from API calls. |
+| LoadingText.css | CSS stylesheet for the loading text. |
+
+#### Navigation bar
+Base path: `src/components/nav/`
+| File/Directory | Description |
+| :--- | :--- |
+| NavBar.js | Main component for the top navigation bar. |
+| NavBar.css | CSS stylesheet for the navigation bar. |
+| LanguageSelector.js | The language selector at the navigation bar. |
+| LanguageSelector.css | CSS stylesheet for the language selector. |
+
+#### Sumo Tournament Schedule Lookup
+Base path: `src/components/`
+| File/Directory | Description |
+| :--- | :--- |
+| SumoScheduleLookup.js | The main component. |
+| SumoScheduleLookup.css | CSS stylesheet for the main component. |
+| sumo/ | Contains the sub-components of this module. |
+
+#### About page
+Base path: `src/components/`
+| File/Directory | Description |
+| :--- | :--- |
+| About.js | The main component. |
+| About.css | CSS stylesheet for the main component. |
+
+### API service(s)
+Base path: `src/api/`
+| File/Directory | Description |
+| :--- | :--- |
+| AbstractAPIService.js | Base module for API webservice modules. |
+| SumoScheduleService.js | Service module for the Sumo Tournament Schedule API. |
+
+### Data types
+Base path: `src/types/`
+| File/Directory | Description |
+| :--- | :--- |
+| APICallResult.js | Wrapper for the data on the result of an API call. |
+| Tournament.js | Represents an entry in the response data of the Sumo Tournament Schedule API. |
+
+### Utility modules
+Base path: `src/utils/`
+| File/Directory | Description |
+| :--- | :--- |
+| EnvironmentUtils.js | Utility functions for the usage of environment variables. |
+| DateUtils.js | Utility functions for date/time manipulation. |
+
+## Test cases
+Base path: `src/`
+| File/Directory | Description |
+| :--- | :--- |
+| App.test.js | Integration tests of `App.js`, ie. the whole app.<br>`App.test.json` at the same directory contains test data for its test cases. |
+| **/\_\_tests\_\_/\*.test.js | Unit test suite of the component with the same name.<br>The `__tests__` folder is at the same directory as the corresponding component. |
 | testUtis.js | Utility functions for test cases. |
 | testData-expecteds.json | Expected text values, etc. that are likely shared among test cases across different suites. |
-| src/setupTests.js | Included upon project creation and meant for including library imports, etc. common for all test suites.<br>See [here](https://create-react-app.dev/docs/running-tests/#srcsetuptestsjs) for details. |
+| setupTests.js | Included upon project creation and meant for including library imports, etc. common for all test suites.<br>See [here](https://create-react-app.dev/docs/running-tests/#srcsetuptestsjs) for details. |
 
 ## Webapp entry point and template
 | File/Directory | Description |
