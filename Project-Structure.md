@@ -1,6 +1,6 @@
-# The Webapp
 Folder structure as created by Create React App: <https://create-react-app.dev/docs/folder-structure>
 
+# The Webapp
 ## The React app
 <img width="750" alt="React component diagram" src="https://github.com/cc-wong/react-demo/assets/52849782/0b5aad04-576a-4754-bf85-674457bf6b14">
 
@@ -61,7 +61,7 @@ Base path: `src/types/`
 | File/Directory | Description |
 | :--- | :--- |
 | APICallResult.js | Wrapper for the data on the result of an API call. |
-| Tournament.js | Represents an entry in the response data of the Sumo Tournament Schedule API. |
+| Tournament.js | Represents the details of a sumo tournament.<br>`APICallResult.responseData` is an array of this data type for the Sumo Tournament Schedule API. |
 
 ### Utility modules
 Base path: `src/utils/`
