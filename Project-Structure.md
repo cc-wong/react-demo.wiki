@@ -2,7 +2,7 @@ Folder structure as created by Create React App: <https://create-react-app.dev/d
 
 # The Webapp
 ## The React app
-<img width="750" alt="React component diagram" src="https://github.com/cc-wong/react-demo/assets/52849782/0b5aad04-576a-4754-bf85-674457bf6b14">
+<img width="590" alt="Component Diagram - Main" src="https://github.com/cc-wong/react-demo/assets/52849782/193d3263-ba4a-4080-8d20-e5282688edd9">
 
 Base path: `src/`
 | File/Directory | Description |
@@ -26,6 +26,7 @@ Base path: `src/components/common/`
 | LoadingText.css | CSS stylesheet for the loading text. |
 
 #### Navigation bar
+
 Base path: `src/components/nav/`
 | File/Directory | Description |
 | :--- | :--- |
@@ -35,6 +36,7 @@ Base path: `src/components/nav/`
 | LanguageSelector.css | CSS stylesheet for the language selector. |
 
 #### Sumo Tournament Schedule Lookup
+
 Base path: `src/components/`
 | File/Directory | Description |
 | :--- | :--- |
